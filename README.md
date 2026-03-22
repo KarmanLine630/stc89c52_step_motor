@@ -1,0 +1,2 @@
+# stc89c52_step_motor
+基于stc89c52的步进电机与滑台项目
